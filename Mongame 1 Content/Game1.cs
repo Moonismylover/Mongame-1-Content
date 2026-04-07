@@ -11,6 +11,10 @@ namespace Mongame_1_Content
 
         Rectangle window;
 
+        Texture2D dinotexture;
+
+        Texture2D golden_slivertexture;
+
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
@@ -24,7 +28,7 @@ namespace Mongame_1_Content
 
             base.Initialize();
 
-            window = new Rectangle(0,0, 800, 600);
+            window = new Rectangle(0,0, 900, 700);
             _graphics.PreferredBackBufferWidth = window.Width;
             _graphics.PreferredBackBufferHeight = window.Height;
             _graphics.ApplyChanges();
@@ -38,6 +42,9 @@ namespace Mongame_1_Content
             _spriteBatch = new SpriteBatch(GraphicsDevice);
 
             // TODO: use this.Content to load your game content here
+
+            dinotexture = Content.Load<Texture2D>("dino");
+            golden_slivertexture = Content.Load<Texture2D>("golden_sliver");
         }
 
         protected override void Update(GameTime gameTime)
@@ -52,11 +59,19 @@ namespace Mongame_1_Content
 
         protected override void Draw(GameTime gameTime)
         {
-            GraphicsDevice.Clear(Color.CornflowerBlue);
+            GraphicsDevice.Clear(Color.Azure);
 
             // TODO: Add your drawing code here
 
-            GraphicsDevice.Clear(Color.AntiqueWhite);
+            _spriteBatch.Begin();
+            _spriteBatch.Draw(dinotexture, new Vector2(10, 10), Color.White);
+            _spriteBatch.Draw(dinotexture, new Vector2(400, 10), Color.White);
+            _spriteBatch.End();
+
+            _spriteBatch.Begin();
+            _spriteBatch.Draw(golden_slivertexture, new Vector2(50, 330), Color.White);
+            _spriteBatch.Draw(golden_slivertexture, new Vector2(500, 330), Color.White);
+            _spriteBatch.End();
 
             base.Draw(gameTime);
         }
