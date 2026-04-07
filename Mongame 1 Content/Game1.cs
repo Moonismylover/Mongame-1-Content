@@ -24,12 +24,12 @@ namespace Mongame_1_Content
 
             base.Initialize();
 
-            window = new Rectangle(0,0, 80, 600);
+            window = new Rectangle(0,0, 800, 600);
             _graphics.PreferredBackBufferWidth = window.Width;
             _graphics.PreferredBackBufferHeight = window.Height;
             _graphics.ApplyChanges();
 
-            
+            this.Window.Title = "Adding Content";
 
         }
 
@@ -55,6 +55,8 @@ namespace Mongame_1_Content
             GraphicsDevice.Clear(Color.CornflowerBlue);
 
             // TODO: Add your drawing code here
+
+            GraphicsDevice.Clear(Color.AntiqueWhite);
 
             base.Draw(gameTime);
         }
