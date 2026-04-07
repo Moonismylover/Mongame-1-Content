@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mongame 1 Content", "Mongame 1 Content\Mongame 1 Content.csproj", "{38AE7690-C545-4F45-9D59-84A6987FCBDA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{38AE7690-C545-4F45-9D59-84A6987FCBDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38AE7690-C545-4F45-9D59-84A6987FCBDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38AE7690-C545-4F45-9D59-84A6987FCBDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38AE7690-C545-4F45-9D59-84A6987FCBDA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A4C12DBC-2398-48B5-946E-3638864B8A64}
+	EndGlobalSection
+EndGlobal
